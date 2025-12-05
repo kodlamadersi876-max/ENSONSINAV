@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    p:first-child{
+        font-weight: bold;
+    }
+    p:last-child{
+        background-color: brown;
+    }
+    h2::before{
+        content: "💥​";
+    }
+    h2::after{
+        content: "​💫​";
+    }
+    button:hover{
+        background-color: aqua;
+    }
+    li:nth-child(odd){
+        background-color: gray;
+    }
+</style>
+<body>
+
+    <div>
+        <p>1111</p>
+        <p>2222</p>
+        <p>3333</p>
+    </div>
+
+    <h2>Merhaba</h2>
+    <button>Üzerine Gel</button>
+    <br>
+    <br>
+    <ul>
+    <li>İçerik 1</li>
+    <li>İçerik 2</li>
+    <li>İçerik 3</li>
+    <li>İçerik 4</li>
+    <li>İçerik 5</li>
+    </ul>
+
+</body>
+</html>
